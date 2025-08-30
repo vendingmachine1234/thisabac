@@ -1,0 +1,7 @@
+{
+  "name": "Abaca Fiber Scanner",
+  "description": "A mobile application to scan and analyze abaca fiber quality using AI. Capture or upload an image to get an instant analysis of its grade, price, and uses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
